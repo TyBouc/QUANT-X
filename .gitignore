@@ -1,0 +1,43 @@
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.so
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# FPGA / Vivado
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.fst
+*.bit
+*.ltx
+*.dcp
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.sim/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+*.csv
+*.parquet
+*.h5
